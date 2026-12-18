@@ -1,0 +1,1 @@
+// Set these values from your own Supabase project. Never use a service_role key in browser code.\nwindow.A2Z_CONFIG={supabaseUrl:"",supabaseAnonKey:""};
