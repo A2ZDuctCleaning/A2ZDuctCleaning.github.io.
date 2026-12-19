@@ -26,6 +26,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const booking = {
       name: v.name.trim(),
+      phone: v.phone.trim(),
       email: v.email.trim(),
       postal_code: v.postal.trim().toUpperCase(),
       city: v.city.trim(),
