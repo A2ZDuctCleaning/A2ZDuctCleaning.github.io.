@@ -58,9 +58,9 @@ document.addEventListener('DOMContentLoaded', () => {
       d.min = new Date().toISOString().slice(0, 10);
 
     } catch (err) {
-      console.error('Booking submission error:', err);
-      s.textContent = 'Unable to submit right now. Please try again later.';
-    } finally {
+  console.error('Booking submission error:', err);
+  s.textContent = 'Booking error: ' + (err.message || 'Unknown error');
+} finally {
       button.disabled = false;
     }
   });
